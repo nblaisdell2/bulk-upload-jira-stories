@@ -1,0 +1,8 @@
+ID,Parent ID,Project,Summary,Issue Type,Description,Reporter,Assignee,Priority,Story point estimate,Acceptance Criteria
+1,,PROJ,User Authentication System,Epic,Implement complete user authentication including login and registration,70121:0f4b5f4c-121e-4cd5-804e-bc078dd6b379,70121:0f4b5f4c-121e-4cd5-804e-bc078dd6b379,High,,
+2,,PROJ,Dashboard Module,Epic,Create main dashboard with widgets and analytics,70121:0f4b5f4c-121e-4cd5-804e-bc078dd6b379,70121:0f4b5f4c-121e-4cd5-804e-bc078dd6b379,Medium,,
+3,1,PROJ,Implement login page,Story,Create login form with email and password fields,70121:0f4b5f4c-121e-4cd5-804e-bc078dd6b379,70121:0f4b5f4c-121e-4cd5-804e-bc078dd6b379,High,5,"Given valid credentials, user can log in successfully"
+4,1,PROJ,Implement registration page,Story,Create registration form with validation,70121:0f4b5f4c-121e-4cd5-804e-bc078dd6b379,70121:0f4b5f4c-121e-4cd5-804e-bc078dd6b379,High,8,"Given valid input, user account is created"
+5,2,PROJ,Create dashboard layout,Story,Design and implement main dashboard grid layout,70121:0f4b5f4c-121e-4cd5-804e-bc078dd6b379,70121:0f4b5f4c-121e-4cd5-804e-bc078dd6b379,Medium,3,Dashboard displays correctly on all screen sizes
+6,3,PROJ,Add email validation,Subtask,Implement email format validation on login form,70121:0f4b5f4c-121e-4cd5-804e-bc078dd6b379,70121:0f4b5f4c-121e-4cd5-804e-bc078dd6b379,Medium,1,
+7,4,PROJ,Add password strength meter,Subtask,Show password strength indicator during registration,70121:0f4b5f4c-121e-4cd5-804e-bc078dd6b379,70121:0f4b5f4c-121e-4cd5-804e-bc078dd6b379,Low,2,
